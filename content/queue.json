@@ -1915,6 +1915,181 @@
         "What is your single biggest money goal for the upcoming financial year?\n\nWhether it is building an emergency fund, starting your first SIP, or closing a credit card loan—reply below and let's keep each other accountable!"
       ],
       "status": "draft"
+    },
+    {
+      "id": "d78-am",
+      "day": 78,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "thread",
+      "parts": [
+        "A nominee is not the legal owner of your bank money.\n\nMany people think naming a nominee means the money belongs to them if something happens.\n\nUnder Indian law, a nominee is only a temporary caretaker until the legal heirs claim it.\n\nHere is what you need to know 🧵",
+        "1. What a nominee actually does\n\nA nominee receives the funds from the bank or mutual fund without probate delays.\n\nTheir job is to hold that money in trust and distribute it to the legal heirs specified in your will or succession law.",
+        "2. When conflicts happen\n\nIf your nominee is your sibling, but your legal heirs under personal law are your spouse and children, disputes can arise.\n\nThe nominee cannot legally keep the cash unless they are also the sole legal heir named in a valid will.",
+        "3. How to keep it simple\n\nMake sure your nominee matches your legal heir.\n\nIf you want your spouse to receive your mutual funds and savings, name them as nominee on all accounts. Then write a simple will that confirms the exact same thing.",
+        "Take 20 minutes this weekend to check nominees across your bank accounts, EPF, and mutual funds.\n\nKeeping them updated saves your family endless paperwork later.\n\nFollow @Sudhirkrs17 for clear personal finance insights without jargon."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d78-pm",
+      "day": 78,
+      "slot": "pm",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "Timing your credit card purchases can give you up to 50 interest-free days.\n\nIf your statement date is the 5th of each month, a big spend on the 6th gives you maximum time before payment is due.\n\nPay in full on the due date to never pay a rupee of interest."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d79-am",
+      "day": 79,
+      "slot": "am",
+      "pillar": "fintech",
+      "type": "thread",
+      "parts": [
+        "Why do small UPI payments fail at grocery stores during peak hours?\n\nEvery normal UPI payment pings your bank's core banking server. If that server is overloaded, the transaction fails.\n\nUPI Lite fixes this completely. Here is how it works 🧵",
+        "1. What is UPI Lite?\n\nIt is an on-device digital wallet built inside apps like Google Pay, PhonePe, and Paytm.\n\nYou load up to Rs 2,000 into the wallet from your bank account. Then you can make payments up to Rs 500 instantly without entering your UPI PIN.",
+        "2. Zero strain on your bank\n\nWhen you pay a chai stall or shopkeeper using UPI Lite, the payment processes off-device through NPCI without hitting your bank's servers.\n\nThat means near-zero transaction failure rates even during peak network traffic.",
+        "3. Clean bank statements\n\nMaking 10 small UPI payments a day fills your bank passbook with dozens of Rs 20 and Rs 50 entries.\n\nWith UPI Lite, your bank statement only shows the wallet top-up entry. Finding important transactions becomes much easier.",
+        "If you make multiple daily spends under Rs 500, setting up UPI Lite takes under a minute and saves you from daily checkout glitches.\n\nFollow @Sudhirkrs17 for practical fintech and payments breakdowns every week."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d79-pm",
+      "day": 79,
+      "slot": "pm",
+      "pillar": "books",
+      "type": "tweet",
+      "parts": [
+        "In The Behavioral Investor, Daniel Crosby shows that your biggest financial risk is not market volatility, but your own behaviour.\n\nPanic selling during dips and chasing trends hurt returns.\n\nA clear written plan and automated SIPs protect you from yourself."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d80-am",
+      "day": 80,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "poll",
+      "parts": [
+        "Where do you keep the largest portion of your emergency fund?\n\nKeeping this safety cushion safe and liquid without losing too much value to inflation is an important personal finance decision."
+      ],
+      "status": "draft",
+      "poll": {
+        "options": [
+          "Savings bank account",
+          "Sweep-in / Bank FD",
+          "Liquid mutual fund",
+          "Cash at home"
+        ],
+        "duration_minutes": 1440
+      }
+    },
+    {
+      "id": "d80-pm",
+      "day": 80,
+      "slot": "pm",
+      "pillar": "ai",
+      "type": "tweet",
+      "parts": [
+        "Bank fees eating into your account? Use AI to catch them.\n\nExport your 6-month bank statement to CSV, remove your private details, and prompt AI:\n\n'List every bank fee, penalty, and charge deducted, along with the total sum.'\n\nYou might be surprised by what you spot."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d81-am",
+      "day": 81,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "thread",
+      "parts": [
+        "Your CTC is Rs 12 lakh, but your monthly in-hand salary feels surprisingly small.\n\nHere is how your salary structure actually works, and why having a higher Basic salary cuts both ways 🧵",
+        "1. Basic Salary\n\nUsually 40% to 50% of your CTC.\n\nA higher basic means higher mandatory EPF contributions and a larger gratuity payout down the road. But it also means higher taxable income and lower take-home cash right now.",
+        "2. House Rent Allowance (HRA)\n\nTypically 40% to 50% of your basic pay.\n\nIf you pay rent and opt for the Old Tax Regime, HRA can save you significant income tax. Under the New Tax Regime, HRA has zero tax exemption.",
+        "3. Special Allowance\n\nWhatever is left of your CTC after basic, HRA, and employer EPF usually gets dumped here.\n\nIt is 100% taxable with no deductions. Companies use it as a flexible buffer to reach your total promised CTC.",
+        "When negotiating a new job offer, look beyond the total CTC number. Check the basic pay and monthly take-home salary breakdown.\n\nFollow @Sudhirkrs17 for clear personal finance insights to make smarter money decisions."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d81-pm",
+      "day": 81,
+      "slot": "pm",
+      "pillar": "engagement",
+      "type": "tweet",
+      "parts": [
+        "At what age did you start your very first mutual fund SIP?\n\nAnd looking back, what finally pushed you to begin investing instead of letting cash sit idle?"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d82-am",
+      "day": 82,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "An unexpected Rs 40,000 car insurance bill is not an emergency. It is a predictable annual expense.\n\nCreate a sinking fund by setting aside Rs 3,500 every month in a separate savings account.\n\nWhen big annual bills arrive, your monthly budget never breaks."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d82-pm",
+      "day": 82,
+      "slot": "pm",
+      "pillar": "books",
+      "type": "tweet",
+      "parts": [
+        "In The Great Mental Models, Volume 1, Shane Parrish writes: \"The map is not the territory.\"\n\nYour mental impression of your finances is not reality.\n\nBefore making big investment decisions, look at your real bank statements and numbers, not rough guesses."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d83-am",
+      "day": 83,
+      "slot": "am",
+      "pillar": "fintech",
+      "type": "tweet",
+      "parts": [
+        "Ever wonder how your electricity, water, and broadband bills sync across all payment apps?\n\nIt runs on BBPS (Bharat Bill Payment System), managed by NPCI.\n\nOne central network pulls your bill instantly, whether you use PhonePe, CRED, or your bank app."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d83-pm",
+      "day": 83,
+      "slot": "pm",
+      "pillar": "engagement",
+      "type": "tweet",
+      "parts": [
+        "How many active credit cards do you carry in your wallet right now?\n\nDo you stick to one primary card for everything, or optimize spends across multiple cards for cashback and air miles?"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d84-am",
+      "day": 84,
+      "slot": "am",
+      "pillar": "ai",
+      "type": "tweet",
+      "parts": [
+        "Use AI to model your home loan repayment before talking to the bank.\n\nPrompt AI:\n'Calculate total interest saved if I pay 1 extra EMI each year on a 20-year home loan of Rs 50 lakh at 8.5% interest.'\n\nInstant math to help you decide if prepayments fit your budget."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d84-pm",
+      "day": 84,
+      "slot": "pm",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "The Rs 1.25 lakh annual LTCG tax exemption on equity mutual funds does not carry forward.\n\nSelling and reinvesting gains up to Rs 1.25 lakh each financial year resets your buying price higher.\n\nThis simple tax-harvesting step cuts your future capital gains tax legally."
+      ],
+      "status": "draft"
     }
   ]
 }
