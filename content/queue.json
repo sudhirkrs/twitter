@@ -1774,7 +1774,7 @@
       "parts": [
         "Did you know the standard UPI daily limit is ₹1 lakh, but NPCI allows up to ₹5 lakh for hospital and educational payments?\n\nCheck with your bank app before transferring large sums during an emergency."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d72-pm",
@@ -1785,7 +1785,7 @@
       "parts": [
         "How many months of basic living expenses do you currently have saved in your emergency fund?"
       ],
-      "status": "draft",
+      "status": "approved",
       "poll": {
         "options": [
           "Less than 1 month",
