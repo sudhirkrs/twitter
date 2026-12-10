@@ -2090,6 +2090,181 @@
         "The Rs 1.25 lakh annual LTCG tax exemption on equity mutual funds does not carry forward.\n\nSelling and reinvesting gains up to Rs 1.25 lakh each financial year resets your buying price higher.\n\nThis simple tax-harvesting step cuts your future capital gains tax legally."
       ],
       "status": "approved"
+    },
+    {
+      "id": "d85-am",
+      "day": 85,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "thread",
+      "parts": [
+        "A Rs 10,000 monthly SIP for 15 years builds serious wealth. But increasing it by just 10% each year can nearly double your final corpus.\n\nHere is how the step-up SIP engine works and why it fits your salary cycle:",
+        "When you start a flat SIP, your investment stays fixed even as your salary grows every year with increments.\n\nA Rs 10,000 SIP that was 20% of your take-home pay at 25 becomes barely 8% of your income at 32. You end up under-investing without realising it.",
+        "A step-up SIP solves this automatically.\n\nYou tell your mutual fund platform to raise your monthly investment by 10% once a year.\n\nIf you start with Rs 10,000 in year one, it becomes Rs 11,000 in year two, Rs 12,100 in year three, and so on.",
+        "The beauty is lifestyle sync.\n\nMost salaried employees get an annual appraisal between 7% and 12%. By directing that pay bump straight into your SIP before lifestyle inflation eats it, you save more painlessly without feeling any pinch.",
+        "You do not need to time the market or pick complex funds to build wealth.\n\nJust start with what you can afford today, automate a 10% annual step-up, and let compounding do the heavy lifting.\n\nFollow @Sudhirkrs17 for clear personal finance insights."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d85-pm",
+      "day": 85,
+      "slot": "pm",
+      "pillar": "books",
+      "type": "tweet",
+      "parts": [
+        "In Reminiscences of a Stock Operator, Edwin Lefèvre wrote:\n\n\"There is nothing new in Wall Street. There can't be, because speculation is as old as the hills. Whatever happens in the stock market today has happened before and will happen again.\""
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d86-am",
+      "day": 86,
+      "slot": "am",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "Tired of your bank passbook showing 40 tiny UPI entries for chai and groceries?\n\nTry UPI Lite.\n\nIt handles payments up to Rs 500 without a UPI PIN. Transactions succeed even when bank servers are down, and your bank statement stays completely clutter-free."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d86-pm",
+      "day": 86,
+      "slot": "pm",
+      "pillar": "engagement",
+      "type": "tweet",
+      "parts": [
+        "Saving 20% of your income is standard advice, but real life rarely follows textbook rules.\n\nWhat percentage of your monthly take-home salary actually goes into investments right now?"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d87-am",
+      "day": 87,
+      "slot": "am",
+      "pillar": "fintech",
+      "type": "thread",
+      "parts": [
+        "Sharing bank statements with lenders by uploading PDFs and net banking credentials is risky.\n\nIndia's Account Aggregator framework quietly changes how your financial data moves.\n\nHere is how it works and why it protects your private banking data:",
+        "In the past, getting a personal loan or credit card required downloading months of bank statements, unprotecting password files, and uploading them to third-party portals.\n\nThis exposed your transaction history, account balance, and personal data to potential leaks.",
+        "Account Aggregators (AAs) act as encrypted digital data pipes regulated by the RBI.\n\nInstead of sharing documents manually, you grant explicit digital consent inside your banking app to share only the specific data a lender needs, for a specific duration.",
+        "The data shared through an Account Aggregator is encrypted end-to-end.\n\nThe AA itself cannot read your financial transactions or store your data. It simply transports the information from your bank to the requesting financial institution securely.",
+        "You can track, pause, or revoke your consent anytime directly from your AA app.\n\nDigital lending is getting faster, and keeping control over who sees your financial data is your best defence.\n\nFollow @Sudhirkrs17 for clear breakdowns on fintech and money."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d87-pm",
+      "day": 87,
+      "slot": "pm",
+      "pillar": "ai",
+      "type": "tweet",
+      "parts": [
+        "Recurring auto-debits quietly drain your bank balance every single month.\n\nPaste your credit card statement text into an AI tool and prompt:\n\"Find all recurring subscriptions, sum their annual cost, and sort by amount.\"\n\nCancel the ones you forgot you were paying for."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d88-am",
+      "day": 88,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "A Rs 5 lakh health insurance cover is rarely enough for a major hospital stay.\n\nInstead of buying an expensive Rs 25 lakh base policy, use a super top-up.\n\nA Rs 5 lakh base plus a Rs 20 lakh super top-up gives you Rs 25 lakh total cover at a fraction of the premium cost."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d88-pm",
+      "day": 88,
+      "slot": "pm",
+      "pillar": "personal-finance",
+      "type": "poll",
+      "parts": [
+        "Relying only on corporate health insurance leaves you vulnerable if you change jobs or face layoffs.\n\nWhere do you get your primary health insurance cover today?"
+      ],
+      "status": "draft",
+      "poll": {
+        "options": [
+          "Company cover only",
+          "Personal policy only",
+          "Both company & personal",
+          "No insurance yet"
+        ],
+        "duration_minutes": 1440
+      }
+    },
+    {
+      "id": "d89-am",
+      "day": 89,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "thread",
+      "parts": [
+        "Buying digital gold or jewellery comes with 3% GST and high making charges.\n\nIf you want gold purely as an investment, Sovereign Gold Bonds (SGBs) offer a smarter route.\n\nHere is why SGBs beat physical and digital gold for long-term investors:",
+        "Physical jewellery carries making charges between 8% and 25%, plus 3% GST that you never recover when selling.\n\nDigital gold on apps also charges 3% GST upfront, plus a 3% to 5% spread between buying and selling prices. You start with an instant loss.",
+        "Sovereign Gold Bonds are issued by the RBI on behalf of the Government of India.\n\nThere are zero making charges, zero storage hassles, and zero GST when bought at issue. You own gold in demat form backed by the sovereign guarantee.",
+        "Two massive perks set SGBs apart:\n\n1. You earn 2.5% fixed annual interest paid semi-annually into your bank account.\n2. If held until the full 8-year maturity, the capital gains are completely exempt from tax under current income tax rules.",
+        "You can buy existing SGB tranches from the secondary stock market via your demat account, often at a discount.\n\nFor asset allocation, they remain one of the most cost-effective ways to hold gold.\n\nFollow @Sudhirkrs17 for practical personal finance breakdowns."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d89-pm",
+      "day": 89,
+      "slot": "pm",
+      "pillar": "books",
+      "type": "tweet",
+      "parts": [
+        "In The Art of Thinking Clearly, Rolf Dobelli explains two traps that cost investors money:\n\nThe sunk-cost fallacy makes you hold losing investments because you already lost cash.\n\nSurvivorship bias makes you copy visible winners while ignoring the majority who failed."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d90-am",
+      "day": 90,
+      "slot": "am",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "Surprised by an auto-debit on your credit card?\n\nRBI rules require banks to send an SMS alert at least 24 hours before any recurring payment goes through.\n\nFor payments above Rs 15,000, an OTP approval is mandatory. You can cancel any mandate directly on your bank portal."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d90-pm",
+      "day": 90,
+      "slot": "pm",
+      "pillar": "engagement",
+      "type": "tweet",
+      "parts": [
+        "If you received an unexpected tax refund of Rs 2 lakh in your bank account tomorrow, what would be your first move?\n\nPay off an existing loan, invest it into a mutual fund, add to your emergency fund, or spend it on a trip?"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d91-am",
+      "day": 91,
+      "slot": "am",
+      "pillar": "ai",
+      "type": "tweet",
+      "parts": [
+        "Most people calculate life insurance coverage with a blunt guess like 10 times their salary.\n\nUse AI with this prompt:\n\"I am 30, earn Rs 15 LPA, have a Rs 40 lakh home loan, and monthly expenses of Rs 50,000. Calculate my ideal term insurance cover with clear reasoning.\""
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d91-pm",
+      "day": 91,
+      "slot": "pm",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "An auto-sweep facility turns idle bank balance into a fixed deposit automatically.\n\nAny money above a set limit (say Rs 25,000) moves into an FD earning higher interest. When you make a UPI payment, it sweeps back instantly.\n\nEnable it in your net banking settings."
+      ],
+      "status": "draft"
     }
   ]
 }
