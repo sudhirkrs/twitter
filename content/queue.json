@@ -2265,6 +2265,182 @@
         "An auto-sweep facility turns idle bank balance into a fixed deposit automatically.\n\nAny money above a set limit (say Rs 25,000) moves into an FD earning higher interest. When you make a UPI payment, it sweeps back instantly.\n\nEnable it in your net banking settings."
       ],
       "status": "approved"
+    },
+    {
+      "id": "d92-am",
+      "day": 92,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "thread",
+      "parts": [
+        "A term insurance policy is pure protection, yet agents constantly push expensive endowment plans.\n\nIf you have people depending on your salary, buying the right term cover is non-negotiable.\n\nHere is how to set up term insurance properly without getting misled 🧵",
+        "1. Calculate the cover amount\n\nDo not pick a random round figure.\n\nA reliable rule of thumb is 15 to 20 times your annual take-home salary, plus any outstanding loans like a home loan.\n\nIf you earn Rs 10 lakh a year, look at a cover of Rs 1.5 to 2 crore.",
+        "2. Choose the right tenure\n\nAvoid buying cover till age 85 or 100. That is an expensive sales pitch.\n\nYou only need cover until your dependents are financially independent and your retirement corpus is ready.\n\nFor most salaried workers, age 60 to 65 is plenty.",
+        "3. Keep it plain vanilla\n\nSkip return-of-premium plans. They charge 2 to 3 times more premium just to return your money decades later without adjusting for inflation.\n\nA simple term plan costs far less. Invest the difference in a mutual fund index SIP instead.",
+        "4. Disclose everything honestly\n\nDeclare every health condition, tobacco use, and family medical history.\n\nHiding smoking or an existing condition gives the insurer a legal reason to reject your family's claim.\n\nHonesty at application protects your nominees later.",
+        "Follow @Sudhirkrs17 for practical personal finance and money systems every week."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d92-pm",
+      "day": 92,
+      "slot": "pm",
+      "pillar": "engagement",
+      "type": "tweet",
+      "parts": [
+        "What is one money habit you picked up from your parents that you still follow today, and one habit you had to unlearn?"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d93-am",
+      "day": 93,
+      "slot": "am",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "Linking your RuPay credit card to UPI makes daily merchant payments seamless, but watch out for impulse spends.\n\nBecause UPI feels frictionless, paying on credit for small grocery and tea runs can quietly inflate your monthly statement balance."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d93-pm",
+      "day": 93,
+      "slot": "pm",
+      "pillar": "books",
+      "type": "tweet",
+      "parts": [
+        "In An Economist Walks into a Brothel, Allison Schrager explains that risk is not something to run away from, but something to choose deliberately.\n\nThe real goal is deciding which risks pay you well enough to take, and shielding yourself from the rest."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d94-am",
+      "day": 94,
+      "slot": "am",
+      "pillar": "ai",
+      "type": "thread",
+      "parts": [
+        "AI can clean up your messy personal finances faster than any spreadsheet.\n\nMost people spend hours sorting transactions by hand every month.\n\nHere is a 4-step workflow to audit your monthly expenses with an AI assistant in under 15 minutes 🧵",
+        "Step 1: Export and sanitize your data\n\nDownload last month's bank or credit card statement as a CSV file.\n\nBefore uploading anything, delete your name, account number, phone number, and address.\n\nKeep only three columns: date, transaction description, and amount.",
+        "Step 2: Prompt for clean categorization\n\nUpload the sanitized CSV and ask the AI to group spends into simple buckets: fixed bills, groceries, dining out, transport, and impulse buys.\n\nAsk it to total each bucket and calculate the percentage of total spend.",
+        "Step 3: Hunt for hidden leaks\n\nPrompt: 'List all recurring subscriptions, repeated micro-transactions under Rs 500, and flag any charges that appeared more than once.'\n\nYou will instantly spot forgotten gym memberships, app subscriptions, or duplicate bill debits.",
+        "Step 4: Set realistic monthly limits\n\nAsk the AI to compare your discretionary spend against a 50-30-20 budget based on your monthly take-home salary.\n\nIt gives you clear spending caps for next month without judging your lifestyle.\n\nFollow @Sudhirkrs17 for more."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d94-pm",
+      "day": 94,
+      "slot": "pm",
+      "pillar": "fintech",
+      "type": "poll",
+      "parts": [
+        "When a recurring subscription charges your credit card, how do you manage it?"
+      ],
+      "status": "draft",
+      "poll": {
+        "options": [
+          "Track via bank app",
+          "Manual calendar alert",
+          "Forget until billed",
+          "Do not use auto-debit"
+        ],
+        "duration_minutes": 1440
+      }
+    },
+    {
+      "id": "d95-am",
+      "day": 95,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "The extra Rs 50,000 tax deduction under Section 80CCD(1B) makes the National Pension System (NPS) attractive for high earners.\n\nJust remember the trade-off: your money stays locked until age 60, and 40% of the maturity corpus must buy an annuity."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d95-pm",
+      "day": 95,
+      "slot": "pm",
+      "pillar": "engagement",
+      "type": "tweet",
+      "parts": [
+        "Which payment method do you reach for first when dining out with friends: UPI, a rewards credit card, or cash?"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d96-am",
+      "day": 96,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "thread",
+      "parts": [
+        "A salary hike feels great until your monthly savings stay completely flat a year later.\n\nLifestyle creep happens quietly. Upgrading your car, apartment, and dining habits eats up every extra rupee.\n\nHere is how to manage a salary hike the smart way 🧵",
+        "1. Automate the raise on day one\n\nThe moment your appraisal letter arrives, decide to split the hike 50-50.\n\nAllocate 50% of the net monthly increase to your investments immediately, before the first higher salary credit hits your account.\n\nWhat you never see, you cannot spend.",
+        "2. Step up existing SIPs\n\nDo not start 5 new mutual funds.\n\nSimply log in to your investment portal and increase the monthly amount on your existing index funds.\n\nIncreasing your SIP contributions in step with income growth drastically speeds up your compounding timeline.",
+        "3. Pay off high-cost debt\n\nIf you have outstanding credit card balances or personal loans, direct the lump-sum bonus or hike money toward clearing them.\n\nEradicating an 18% to 40% interest burden gives an immediate, guaranteed financial return.",
+        "4. Enjoy the remaining half guilt-free\n\nThe remaining 50% of your hike is yours to upgrade your lifestyle, travel, or pursue hobbies.\n\nSustainable wealth building is not about deprivation. It is about balancing current happiness with future freedom.\n\nFollow @Sudhirkrs17 for more."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d96-pm",
+      "day": 96,
+      "slot": "pm",
+      "pillar": "ai",
+      "type": "tweet",
+      "parts": [
+        "AI is transforming fraud detection behind payment gateways in milliseconds.\n\nMachine learning models analyze your device ID, typing cadence, location, and typical spending patterns instantly to block unauthorized card transactions before you even notice."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d97-am",
+      "day": 97,
+      "slot": "am",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "Debit card fraud and credit card fraud are handled very differently by banks.\n\nWith a debit card, stolen money leaves your bank account immediately, disrupting your cash flow.\n\nWith a credit card, the bank's money is on the line while the dispute is investigated."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d97-pm",
+      "day": 97,
+      "slot": "pm",
+      "pillar": "books",
+      "type": "tweet",
+      "parts": [
+        "In Think and Grow Rich, Napoleon Hill writes: \"Whatever the mind of man can conceive and believe, it can achieve.\"\n\nVague hopes do not build wealth. Turn 'I want to be rich' into an exact target figure, a realistic date, and a committed monthly savings plan."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d98-am",
+      "day": 98,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "A good credit score is not built by taking loans you do not need.\n\nPay your full credit card bill on time, keep credit utilization below 30% of your limit, and avoid applying for multiple new cards in a short window. Consistency beats clever tricks every time."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d98-pm",
+      "day": 98,
+      "slot": "pm",
+      "pillar": "engagement",
+      "type": "tweet",
+      "parts": [
+        "If your employer offered you the choice between a 10% salary hike or an extra 15 days of paid annual leave, which would you pick?"
+      ],
+      "status": "draft"
     }
   ]
 }
