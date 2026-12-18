@@ -2280,7 +2280,7 @@
         "4. Disclose everything honestly\n\nDeclare every health condition, tobacco use, and family medical history.\n\nHiding smoking or an existing condition gives the insurer a legal reason to reject your family's claim.\n\nHonesty at application protects your nominees later.",
         "Follow @Sudhirkrs17 for practical personal finance and money systems every week."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d92-pm",
@@ -2291,7 +2291,7 @@
       "parts": [
         "What is one money habit you picked up from your parents that you still follow today, and one habit you had to unlearn?"
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d93-am",
@@ -2302,7 +2302,7 @@
       "parts": [
         "Linking your RuPay credit card to UPI makes daily merchant payments seamless, but watch out for impulse spends.\n\nBecause UPI feels frictionless, paying on credit for small grocery and tea runs can quietly inflate your monthly statement balance."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d93-pm",
@@ -2313,7 +2313,7 @@
       "parts": [
         "In An Economist Walks into a Brothel, Allison Schrager explains that risk is not something to run away from, but something to choose deliberately.\n\nThe real goal is deciding which risks pay you well enough to take, and shielding yourself from the rest."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d94-am",
@@ -2328,7 +2328,7 @@
         "Step 3: Hunt for hidden leaks\n\nPrompt: 'List all recurring subscriptions, repeated micro-transactions under Rs 500, and flag any charges that appeared more than once.'\n\nYou will instantly spot forgotten gym memberships, app subscriptions, or duplicate bill debits.",
         "Step 4: Set realistic monthly limits\n\nAsk the AI to compare your discretionary spend against a 50-30-20 budget based on your monthly take-home salary.\n\nIt gives you clear spending caps for next month without judging your lifestyle.\n\nFollow @Sudhirkrs17 for more."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d94-pm",
@@ -2339,7 +2339,7 @@
       "parts": [
         "When a recurring subscription charges your credit card, how do you manage it?"
       ],
-      "status": "draft",
+      "status": "approved",
       "poll": {
         "options": [
           "Track via bank app",
@@ -2359,7 +2359,7 @@
       "parts": [
         "The extra Rs 50,000 tax deduction under Section 80CCD(1B) makes the National Pension System (NPS) attractive for high earners.\n\nJust remember the trade-off: your money stays locked until age 60, and 40% of the maturity corpus must buy an annuity."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d95-pm",
@@ -2370,7 +2370,7 @@
       "parts": [
         "Which payment method do you reach for first when dining out with friends: UPI, a rewards credit card, or cash?"
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d96-am",
@@ -2385,7 +2385,7 @@
         "3. Pay off high-cost debt\n\nIf you have outstanding credit card balances or personal loans, direct the lump-sum bonus or hike money toward clearing them.\n\nEradicating an 18% to 40% interest burden gives an immediate, guaranteed financial return.",
         "4. Enjoy the remaining half guilt-free\n\nThe remaining 50% of your hike is yours to upgrade your lifestyle, travel, or pursue hobbies.\n\nSustainable wealth building is not about deprivation. It is about balancing current happiness with future freedom.\n\nFollow @Sudhirkrs17 for more."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d96-pm",
@@ -2396,7 +2396,7 @@
       "parts": [
         "AI is transforming fraud detection behind payment gateways in milliseconds.\n\nMachine learning models analyze your device ID, typing cadence, location, and typical spending patterns instantly to block unauthorized card transactions before you even notice."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d97-am",
@@ -2407,7 +2407,7 @@
       "parts": [
         "Debit card fraud and credit card fraud are handled very differently by banks.\n\nWith a debit card, stolen money leaves your bank account immediately, disrupting your cash flow.\n\nWith a credit card, the bank's money is on the line while the dispute is investigated."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d97-pm",
@@ -2418,7 +2418,7 @@
       "parts": [
         "In Think and Grow Rich, Napoleon Hill writes: \"Whatever the mind of man can conceive and believe, it can achieve.\"\n\nVague hopes do not build wealth. Turn 'I want to be rich' into an exact target figure, a realistic date, and a committed monthly savings plan."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d98-am",
@@ -2429,7 +2429,7 @@
       "parts": [
         "A good credit score is not built by taking loans you do not need.\n\nPay your full credit card bill on time, keep credit utilization below 30% of your limit, and avoid applying for multiple new cards in a short window. Consistency beats clever tricks every time."
       ],
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "d98-pm",
@@ -2440,7 +2440,7 @@
       "parts": [
         "If your employer offered you the choice between a 10% salary hike or an extra 15 days of paid annual leave, which would you pick?"
       ],
-      "status": "draft"
+      "status": "approved"
     }
   ]
 }
