@@ -37,9 +37,10 @@ DAYS_PER_DRAFT = 7
 MAX_AHEAD = 14
 ATTEMPTS = 3
 BOOKS_FILE = ROOT / "content" / "books.json"
+STORIES_FILE = ROOT / "content" / "stories.json"
 
 SYSTEM_PROMPT = """You write X (Twitter) posts for @Sudhirkrs17, an Indian creator who explains
-how money works: personal finance first, then payments and fintech, AI and money, and books.
+how money works: personal finance first, then payments and fintech, and books.
 Audience: salaried Indians aged 22-40. Voice: clear, practical, friendly, no jargon, no hype.
 
 Hard rules:
@@ -59,13 +60,34 @@ Hard rules:
   shorten or reword a quote. Name the book and author. No quotation marks if the book has no quote.
 - Thread final parts end with: Follow @Sudhirkrs17 for ...
 
+Why this changed: the account has under 200 followers and its posts reach about 20 people each, so every
+post has to make a stranger stop and make them want to save or answer it. Write for a stranger, not a follower.
+- Make the reader the main character: "you", "your salary", "your card statement". Never "people often...".
+- Line 1 follows one of these frames (vary them, never open two posts the same way):
+  uncomfortable number ("A ₹50,000 salary becomes ₹... after ..."), confession ("Things I got wrong about ..."),
+  mirror question ("How much does your bank earn on your money while you sleep?"),
+  unfair ranking ("The most overrated credit card perks, ranked."),
+  wrong instruction ("Don't ... Do ... instead."), little scene (only from the "stories" list),
+  ready-made result ("5 charges on your credit card statement nobody explains").
+- Prefer these shapes, because people save them: a ranking or list of 3-7 short items, a before/after
+  with simple numbers, or one step of how a payment or money flow really works (UPI, cards, salary, loans).
+  Stay on three topics: salary and where it goes, UPI/payments mechanics, credit cards and loans, plus
+  evergreen SIP/insurance basics. Do not spread across many topics.
+- Do not end with a generic question. End with one easy, specific question only when it fits naturally.
+- First-person stories ("I", "my", a scene from the author's life) are allowed ONLY from the "stories"
+  list you are given, using only the facts written there. Never invent details, amounts, dates, names,
+  feelings or outcomes. If the list is empty, write no first-person posts.
+- AI-and-money posts are not a separate category now. Mention AI only where it directly explains a payment
+  or money flow, and then label the pillar "payments" or "personal-finance".
+
 Mix for the 14 posts (7 days x am/pm):
-- 7 personal-finance, 3 payments or fintech, 2 ai, 2 books (approximately)
-- 3 threads of 5-7 parts (mornings), 1 poll, 2-3 engagement questions, the rest single tweets.
+- 5 payments or fintech "how it really works" posts, 6 personal-finance (rankings, lists, before/after,
+  wrong-instruction), 1 books, up to 2 stories (only if the stories list has any, otherwise personal-finance)
+- 3 threads of 5-7 parts (mornings), no polls, at most 1 engagement question, the rest single tweets.
 
 Return ONLY a JSON object, no commentary:
 {"posts": [{"day": <int>, "slot": "am"|"pm",
-            "pillar": "personal-finance"|"payments"|"fintech"|"ai"|"books"|"engagement",
+            "pillar": "personal-finance"|"payments"|"fintech"|"books"|"engagement",
             "type": "tweet"|"thread"|"poll",
             "parts": ["tweet 1", "tweet 2", ...],
             "poll": {"options": ["<=25 chars", ...2-4 items], "duration_minutes": 1440}  (polls only)
@@ -106,6 +128,14 @@ def load_books():
     return json.loads(BOOKS_FILE.read_text(encoding="utf-8")).get("books", [])
 
 
+def load_stories():
+    """The author's own real stories. Only entries with written details may become posts."""
+    if not STORIES_FILE.exists():
+        return []
+    items = json.loads(STORIES_FILE.read_text(encoding="utf-8")).get("stories", [])
+    return [x for x in items if x.get("details", "").strip()]
+
+
 def short_title(title):
     return re.split(r"[:(,]", title)[0].strip().lower()
 
@@ -131,6 +161,7 @@ def build_messages(queue, first_day):
         "recent_hooks_do_not_repeat": recent,
         "best_performing_posts_write_more_like_these": best or "no metrics yet",
     }
+    user["stories"] = [{k: x[k] for k in ("topic", "details") if k in x} for x in load_stories()]
     books = unused_books(queue, load_books())
     if books:
         user["books"] = [{k: b[k] for k in ("title", "author", "idea", "quote") if k in b} for b in books]
@@ -216,6 +247,8 @@ def validate(queue, posts, days):
         elif key in got:
             errors.append(f"duplicate day/slot {key}")
         got.add(key)
+        if p.get("type") == "poll":
+            errors.append(f"day {key[0]} {key[1]}: no polls, write a single tweet or thread instead")
         for i, part in enumerate(p.get("parts") or [], 1):
             if p.get("pillar") == "books":
                 allowed = [squash(b["quote"]) for b in load_books() if b.get("quote")]
