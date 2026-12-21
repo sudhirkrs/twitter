@@ -77,6 +77,8 @@ Build an **X List** (private) of 50–100 accounts: large Indian personal-financ
 
 ## 4. Milestones and timeline
 
+> **Update, Dec 2026:** the account is at about 187 followers, so these timelines have slipped. The current plan is [`SPRINT.md`](SPRINT.md), a 30-day reply-first sprint.
+
 These timelines are realistic with daily consistency. Accounts that skip the reply routine grow much slower.
 
 | Phase | Followers | Weeks | Focus |
