@@ -2441,6 +2441,174 @@
         "If your employer offered you the choice between a 10% salary hike or an extra 15 days of paid annual leave, which would you pick?"
       ],
       "status": "approved"
+    },
+    {
+      "id": "d99-am",
+      "day": 99,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "thread",
+      "parts": [
+        "A 20-year home loan EMI makes the bank rich before it makes you debt-free.\n\nOn a ₹50 lakh loan at 9%, your interest exceeds ₹57 lakh. You pay more in interest than the loan principal.\n\nHere is how one extra EMI a year breaks that trap:",
+        "Part 1: The math banks keep quiet about.\n\nYour EMI looks equal every month, but the inside split changes.\n\nIn year one, nearly 80% of each EMI goes straight to bank interest. Almost nothing cuts your principal balance.",
+        "Part 2: Prepay just one extra EMI per year.\n\nPay 13 EMIs instead of 12 annually toward your principal.\n\nOn a 20-year ₹50 lakh loan, this single move can slash your tenure by over 4 years and save you roughly ₹12 lakh in interest.",
+        "Part 3: Or increase your EMI by 5% every year.\n\nAs your salary grows, increase your monthly home loan EMI by just 5% each year.\n\nThis wipes out the 20-year loan in under 12 years. You save tens of lakhs without feeling a sudden pinch.",
+        "Part 4: Rules to follow before prepaying.\n\n1. Ensure zero prepayment penalties (standard for floating rate home loans for individuals).\n2. Specify in writing to reduce loan tenure, not the monthly EMI amount.\n3. Keep your emergency fund untouched.",
+        "Follow @Sudhirkrs17 for practical guides on how money, loans, and payments really work."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d99-pm",
+      "day": 99,
+      "slot": "pm",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "Don't panic if money leaves your account during a failed UPI transaction.\n\nThe money sits in an inter-bank pool. Under RBI rules, if the failed amount does not reverse within T+1 day, your bank owes you ₹100 per day of delay."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d100-am",
+      "day": 100,
+      "slot": "am",
+      "pillar": "fintech",
+      "type": "tweet",
+      "parts": [
+        "How much does a merchant know about your card when you buy online?\n\nZero real numbers.\n\nTokenisation replaces your 16-digit card number with a unique token. Even if the merchant gets hacked, that token cannot be used anywhere else."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d100-pm",
+      "day": 100,
+      "slot": "pm",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "The most overrated credit card perks, ranked:\n\n1. Lounge access with ₹35k spend rules\n2. 1-for-1 movie tickets with ₹200 caps\n3. Points worth 20 paise that expire in a year\n\nA simple flat cashback card beats complicated reward catalogs every time."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d101-am",
+      "day": 101,
+      "slot": "am",
+      "pillar": "payments",
+      "type": "thread",
+      "parts": [
+        "A ₹20 chai payment takes 2 seconds on your phone screen.\n\nBehind that screen, 5 separate financial systems talk, verify, and settle in under 1,500 milliseconds.\n\nHere is how a UPI payment actually works step by step:",
+        "Step 1: The QR code scan.\n\nYour app reads the merchant's Virtual Payment Address (VPA). Your app asks you for the amount and contacts your Payment Service Provider (PSP) like Google Pay, PhonePe, or Paytm.",
+        "Step 2: Authentication.\n\nYou enter your 4 or 6-digit UPI PIN. That PIN never touches the payment app. It goes straight into an encrypted sandbox run by your remitter bank.",
+        "Step 3: The switch.\n\nNPCI acts as the central switch. Once your bank approves the debit, NPCI routes the green light to the merchant bank to credit the vendor's account.",
+        "Step 4: Immediate confirmation vs actual settlement.\n\nYou and the chai stall hear the soundbox confirm the payment instantly. But the actual inter-bank settlement happens later in net settlement batches via RBI.",
+        "Follow @Sudhirkrs17 for clear breakdowns of payments, fintech, and personal finance."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d101-pm",
+      "day": 101,
+      "slot": "pm",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "4 bank accounts to end monthly salary stress:\n\n1. Salary in (income lands here, debit card locked away)\n2. Bills & fixed costs (rent, EMI auto-debited)\n3. Daily spends (monthly allowance transferred here)\n4. Emergency reserve (untouched liquid cash)"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d102-am",
+      "day": 102,
+      "slot": "am",
+      "pillar": "fintech",
+      "type": "tweet",
+      "parts": [
+        "5 charges on your credit card statement nobody explains:\n\n1. Currency conversion fee on foreign sites\n2. 18% GST on card fees & interest\n3. Overlimit penalty fee\n4. Late fee plus finance charges on full balance\n5. Cash advance upfront fee"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d102-pm",
+      "day": 102,
+      "slot": "pm",
+      "pillar": "books",
+      "type": "tweet",
+      "parts": [
+        "In How Not to Be Wrong, Jordan Ellenberg shows that maths is simply common sense in disguise.\n\nUse basic probability to see through confident financial claims, especially those that sound sophisticated but ignore the actual likelihood or size of an effect."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d103-am",
+      "day": 103,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "thread",
+      "parts": [
+        "A ₹1,00,000 salary can feel like ₹30,000 by the 10th of the month if you leave money management to memory.\n\nHere is a 3-step salary-day automation system you can set up in one evening:",
+        "Step 1: Set auto-investments for Day 2 after salary.\n\nIf salary credits on the 30th, schedule your index fund mutual fund SIPs and recurring deposits for the 2nd.\n\nInvesting first means you never accidentally spend your savings on weekend dinners.",
+        "Step 2: Move fixed obligations to a bills-only account.\n\nCalculate your rent, utilities, loan EMI, and maid payments. Set a single standing instruction to move that exact lump sum to a secondary zero-balance account where all auto-debits run.",
+        "Step 3: What remains in your primary account is guilt-free.\n\nNo budgeting apps needed. If ₹25,000 remains after savings and bills, spend it however you like throughout the month. When that balance hits zero, discretionary spending pauses.",
+        "Follow @Sudhirkrs17 for simple, tested frameworks to manage your salary and grow wealth."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d103-pm",
+      "day": 103,
+      "slot": "pm",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "Why does UPI Lite succeed when standard UPI times out?\n\nUPI Lite holds an on-device wallet up to ₹2,000. Under ₹500, it bypasses core bank servers completely. No PIN needed, zero bank server traffic, and no small tea debits cluttering your passbook."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d104-am",
+      "day": 104,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "Don't fall for zero-cost EMI offers on gadgets without checking the invoice.\n\nRetailers often deduct the interest amount as a discount upfront, but the bank adds 18% GST on that interest component plus a processing fee. Your 0% EMI quietly costs an extra 2% to 4%."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d104-pm",
+      "day": 104,
+      "slot": "pm",
+      "pillar": "fintech",
+      "type": "tweet",
+      "parts": [
+        "How does a lender check your bank statement without your net banking login?\n\nThrough the Account Aggregator framework. You give encrypted, time-limited consent. Your data moves between RBI-regulated entities with zero PDF uploads or credential sharing."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d105-am",
+      "day": 105,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "How does a repo rate hike silently hurt your home loan?\n\nWhen rates rise, banks rarely raise your EMI. They silently stretch your tenure instead.\n\nA 1.5% rate hike on a 20-year loan can add 6 to 8 years of payments if you do not step in to reset it."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d105-pm",
+      "day": 105,
+      "slot": "pm",
+      "pillar": "engagement",
+      "type": "tweet",
+      "parts": [
+        "When you get your monthly salary credit alert, what is the very first transaction you make that same day?"
+      ],
+      "status": "draft"
     }
   ]
 }
