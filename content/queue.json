@@ -2609,6 +2609,175 @@
         "When you get your monthly salary credit alert, what is the very first transaction you make that same day?"
       ],
       "status": "draft"
+    },
+    {
+      "id": "d106-am",
+      "day": 106,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "thread",
+      "parts": [
+        "A ₹75,000 salary becomes ₹45,000 on day one after rent, EMI, and essential bills leave your bank account.\n\nIf you don't assign every remaining rupee a specific job immediately, it disappears on small daily spends.\n\nHere is a 4-step monthly salary system 🧵",
+        "Step 1: Automated transfers on salary day.\nSet up auto-debits for your SIPs and recurring deposits on the 1st or 2nd of the month.\n\nTreat savings as a mandatory non-negotiable bill before you spend on anything else.",
+        "Step 2: Create a buffer account.\nMove 15% of your income into a separate zero-balance account for utility bills and groceries.\n\nKeeping bill money separate stops you from accidentally spending rent money on weekend dining out.",
+        "Step 3: The fun money bucket.\nKeep only your discretionary spending balance in your daily transaction account.\n\nWhen that account reaches zero, your discretionary spending stops until next month. No dipping into savings.",
+        "Step 4: Review once every 6 months.\nAs your salary increases, step up your automated savings by 10% instead of upgrading your lifestyle instantly.\n\nAutomating your money flow removes willpower from financial discipline.",
+        "Follow @Sudhirkrs17 for practical insights on personal finance, payments, and wealth building."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d106-pm",
+      "day": 106,
+      "slot": "pm",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "4 steps your bank takes when you report an unauthorized credit card charge:\n\n1. Temporary credit issued to your account\n2. Merchant bank requested for proof\n3. Evidence reviewed by network\n4. Final resolution in 45 days\n\nAlways report within 3 days."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d107-am",
+      "day": 107,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "Don't buy a ₹25 lakh basic health insurance policy. Do this instead.\n\nBuy a standard base plan of ₹5 lakh, and add a ₹20 lakh super top-up plan with a ₹5 lakh deductible.\n\nYou get ₹25 lakh total cover at nearly half the annual premium cost."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d107-pm",
+      "day": 107,
+      "slot": "pm",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "How does your UPI app process millions of transactions during peak hours without crashing?\n\n1. Request sent to NPCI router\n2. Remitter bank debit engine executes transfer\n3. Beneficiary bank credit engine confirms receipt\n4. Confirmation sent in under 3 seconds"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d108-am",
+      "day": 108,
+      "slot": "am",
+      "pillar": "payments",
+      "type": "thread",
+      "parts": [
+        "3 hidden steps that happen in 2 seconds when you swipe your credit card at a store 🧵",
+        "Step 1: Authorization.\nThe merchant terminal encrypts your card details and sends them to the acquirer bank.\nThe acquirer passes the request to Visa or Mastercard to check your account status.",
+        "Step 2: Verification.\nYour card issuing bank verifies your available credit limit and CVV/PIN.\nIf valid, it blocks the transaction amount immediately and sends an approval code back.",
+        "Step 3: Settlement.\nAt midnight, the merchant bank submits all approved transactions to the card network.\nNet funds are transferred from your bank to the merchant, minus a 1-2% fee.",
+        "Step 4: Security layer.\nTokenisation replaces your real 16-digit card number with a random dynamic code during this process.\nYour actual card data is never stored on the merchant server.",
+        "Follow @Sudhirkrs17 for simple breakdowns of fintech, payments, and personal finance."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d108-pm",
+      "day": 108,
+      "slot": "pm",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "Things I got wrong about emergency funds for years:\n\n1. Keeping it in locked fixed deposits with penalties\n2. Counting credit card limits as emergency reserves\n3. Investing it in equity funds for returns\n\nKeep 6 months of expenses in a liquid fund."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d109-am",
+      "day": 109,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "The most overrated home loan features, ranked:\n\n1. Free credit card bundle (distracts from interest rate)\n2. Hybrid fixed-floating rate (resets higher)\n3. Zero processing fee offers (offset by admin fees)\n\nFocus only on low floating rate and zero prepayment penalty."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d109-pm",
+      "day": 109,
+      "slot": "pm",
+      "pillar": "books",
+      "type": "tweet",
+      "parts": [
+        "In Billion Dollar Whale, Tom Wright and Bradley Hope explain how billions moved through shell companies and top global banks without raising flags.\n\nPrestige and polish are never proof of safety. Always ask where the money really comes from."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d110-am",
+      "day": 110,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "thread",
+      "parts": [
+        "A ₹50 lakh home loan at 8.5% for 20 years costs you ₹54 lakh in interest alone—more than the loan amount itself.\n\nMost of your early EMIs go straight to paying bank interest, not your principal.\n\nHere is how to cut that interest in half 🧵",
+        "How loan interest works in early years:\nIn year 1, almost 80% of every EMI pays off interest charges.\nYour principal balance barely moves despite paying lakhs of rupees.",
+        "Strategy 1: Pay 1 extra EMI every year.\nMaking just one additional EMI payment per year toward principal reduces your loan tenure from 20 years to roughly 16 years.",
+        "Strategy 2: Step up your EMI by 5% annually.\nAs your salary grows, increase your monthly loan payment by 5%.\nThis simple adjustment saves over ₹20 lakh in interest charges over the life of the loan.",
+        "Strategy 3: Direct early bonuses to principal.\nPrepaying principal in the first 5 years has double the impact compared to prepaying in year 15, because interest compounds on the remaining balance.",
+        "Follow @Sudhirkrs17 for practical personal finance strategies, loans, and wealth building."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d110-pm",
+      "day": 110,
+      "slot": "pm",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "Don't enter your UPI PIN to receive money into your bank account.\n\nEntering your PIN always debits money from your account. Receiving payments never requires a PIN.\n\nIf a buyer or app asks for a PIN to send you funds, it is a scam 100% of the time."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d111-am",
+      "day": 111,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "How much is your idle bank balance losing to inflation every single day?\n\nIf you keep ₹2 lakh in a savings account earning 3% while inflation runs at 6%, your real purchasing power drops by ₹6,000 every year.\n\nMove excess cash into liquid funds."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d111-pm",
+      "day": 111,
+      "slot": "pm",
+      "pillar": "payments",
+      "type": "tweet",
+      "parts": [
+        "The most common reasons for failed UPI transactions, ranked:\n\n1. Bank server downtime during peak hours\n2. Entering wrong UPI PIN multiple times\n3. Exceeding daily bank transfer limit\n4. Intermittent mobile data connectivity\n\nUPI Lite avoids server delays completely."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d112-am",
+      "day": 112,
+      "slot": "am",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "Don't buy term insurance policies with return of premium options. Do this instead.\n\nPure term plans cost 50-70% less. Take the saved premium and invest it in a simple low-cost index fund or SIP over 30 years.\n\nYou build far greater wealth this way."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "d112-pm",
+      "day": 112,
+      "slot": "pm",
+      "pillar": "personal-finance",
+      "type": "tweet",
+      "parts": [
+        "4 things to check on your credit card statement every month:\n\n1. Undisclosed annual fee charges\n2. Forex markup fees on international subscriptions\n3. Duplicate merchant billing entries\n4. Reward points expiration dates\n\nChecking takes 2 minutes and prevents leaks."
+      ],
+      "status": "draft"
     }
   ]
 }
